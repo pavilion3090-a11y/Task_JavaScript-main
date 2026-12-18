@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ใบงาน JavaScript พื้นฐาน</title>
+</head>
+<body>
+
+    <script>
+        const placeName = "วัดพระแก้ว";
+        let ticketPrice = 100;
+        let visitors = 5;
+
+        document.write("<h2>ยินดีต้อนรับสู่ " + placeName + "</h2>");
+        document.write("ราคาบัตรเข้าชม: " + ticketPrice + " บาท<br>");
+        document.write("จำนวนผู้เข้าชม: " + visitors + " คน<br><hr>");
+
+        console.log("สถานที่ท่องเที่ยว:", placeName);
+        console.log("ราคาบัตร:", ticketPrice);
+        console.log("จำนวนผู้เข้าชม:", visitors);
+
+        let totalPrice = ticketPrice * visitors;
+        let remainder = visitors % 3;
+
+        document.write("<h3>ผลการคำนวณ</h3>");
+        document.write("ราคารวมทั้งหมด: " + totalPrice + " บาท<br>");
+        document.write("แบ่งกลุ่มละ 3 คน จะเหลือเศษ: " + remainder + " คน<br><hr>");
+
+        let age = 16;
+
+        document.write("<h3>ตรวจสอบสิทธิ์ราคาบัตร (อายุ " + age + " ปี)</h3>");
+        if (age >= 18) {
+            document.write("สามารถซื้อบัตรราคาผู้ใหญ่ได้<br><hr>");
+
+        } else {
+            
+            document.write("ได้รับสิทธิ์ส่วนลดราคาเด็ก/นักเรียน<br><hr>");
+        }
+
+        document.write("<h3>รอบการเข้าชมสถานที่ท่องเที่ยว</h3>");
+        for (let i = 1; i <= 5; i++) {
+            document.write("รอบการเข้าชมที่ " + i + "<br>");
+        }
+    </script>
+
+</body>
+</html>
